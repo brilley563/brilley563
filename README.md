@@ -63,7 +63,52 @@ I work across the frontend and backend, and I like turning real-world problems i
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
+
+## 🔗 Blockchain
+
+**Smart Contracts & Networks**
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+
+**Web3 Tooling**
+
+![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/ethers.js-2E3440?style=for-the-badge&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logoColor=black)
+![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=for-the-badge&logo=metamask&logoColor=white)
+
+**Concepts**
+
+- 🔐 Cryptography: hashing, keys, signatures, Merkle trees
+- ⛽ Ethereum / EVM networks: gas, transactions, wallets
+- 🧱 DApp development: contract and frontend integration
+
+## 🛡️ Ethical Hacking & Security
+
+**Reconnaissance & Web Testing**
+
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
+
+**Network Analysis & Exploitation**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-E8473F?style=for-the-badge&logoColor=white)
+
+**Environments**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+**Techniques**
+
+- 🔎 OSINT and enumeration
+- 💉 SQL injection and XSS
+- 🧠 Reverse engineering: static and dynamic analysis
+- 🚩 CTF practice and privilege escalation
 
 ## 📊 GitHub Stats
 
