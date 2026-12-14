@@ -2,11 +2,15 @@
   
   <img width="1000" height="563" alt="75005b01-8293-440b-86d5-af8cfedf00a6" src="https://github.com/user-attachments/assets/9d6bc54e-3d4a-40fd-bad3-b4979187b658" />
   
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hey+there%2C+I+AM+BRILLIANT+WORLD+%F0%9F%91%BE;Full-Stack+%26+Blockchain+Developer;Network+Security Enthusiast+%7C+Penetration+Tester;" alt="Bouncing SVG" />
+  <p align="center">
 
-![Hacker](https://img.shields.io/badge/-%5BROOT%5D-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF41)
+  <b/>
+  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF3B3B&center=true&vCenter=true&width=600&lines=Hey+there%2C+I+AM+BRILLIANT+WORLD+%F0%9F%91%BE;Full-Stack+%26+Blockchain+Developer;Network+Security+%7C+Penetration+Tester" alt="Brilliant World animated intro" />
+</p>
+
+
 ![CS Student](https://img.shields.io/badge/CS_Student-KSU-FF6B6B?style=for-the-badge&logo=academia&logoColor=white)
-![Learner](https://img.shields.io/badge/Learner-%F0%9F%A4%93-FFD93D?style=for-the-badge)
 
 </div>
 
@@ -84,6 +88,7 @@ I work across the frontend and backend, and I like turning real-world problems i
 ---
 
 <div align="center">
+
 
 **Always learning, always building, one exploit at a time.** 👾
 
