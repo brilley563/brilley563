@@ -85,8 +85,6 @@ I work across the frontend and backend, and I like turning real-world problems i
 
 <div align="center">
 
-### 🚀 Founder of **Hydratech** & **Inner Tech Masterminds**
-
 **Always learning, always building, one exploit at a time.** 👾
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer)
