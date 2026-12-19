@@ -18,7 +18,7 @@
 
 ## 🧠 About Me
 
-I'm a SOFTWARE DEVELOPER who enjoys designing, building, and maintaining practical applications that people can actually use.
+I'm a Software Engineer who enjoys designing, building, and maintaining practical applications that people can actually use.
 
 I work where building and breaking meet:
 - ⛓️ **Smart contracts** and decentralized apps
